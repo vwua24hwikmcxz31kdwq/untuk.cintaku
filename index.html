@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Untuk Cantikku ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background">
+        <div class="background-glow glow-one"></div>
+        <div class="background-glow glow-two"></div>
+        <div class="stars-background" id="starsBackground"></div>
+    </div>
+
+
+    <!-- HALAMAN PEMBUKA -->
+    <main class="story-container" id="openingPage">
+
+        <section class="opening-section">
+
+            <!-- Judul melengkung -->
+            <div class="birthday-heading">
+                <svg viewBox="0 0 500 130" class="curved-title">
+
+                    <defs>
+                        <path
+                            id="titleCurve"
+                            d="M 35,105 Q 250,-15 465,105"
+                        />
+                    </defs>
+
+                    <text>
+                        <textPath
+                            href="#titleCurve"
+                            startOffset="50%"
+                            text-anchor="middle"
+                        >
+                            SELAMAT ULANG TAHUN
+                        </textPath>
+                    </text>
+
+                </svg>
+
+                <h1 class="main-title">CANTIKKU</h1>
+            </div>
+
+
+            <!-- Pesan ulang tahun -->
+            <div class="birthday-message">
+
+                <p id="birthdayText" class="typewriter-text"></p>
+
+            </div>
+
+
+            <!-- Kotak hadiah -->
+            <div class="gift-container" id="giftContainer">
+
+                <div class="gift-box" id="giftBox">
+
+                    <div class="gift-lid" id="giftLid">
+                        <div class="gift-bow"></div>
+                    </div>
+
+                    <div class="gift-body">
+                        <div class="gift-ribbon"></div>
+                    </div>
+
+                </div>
+
+                <p class="gift-instruction" id="giftInstruction">
+                    SENTUH HADIAHNYA 🎁
+                </p>
+
+            </div>
+
+
+            <!-- Tempat animasi bintang -->
+            <div class="star-container" id="starContainer"></div>
+
+
+            <!-- Karakter Suzune -->
+            <section class="character-section" id="characterSection">
+
+                <div class="character-wrapper">
+
+                    <img
+                        src="https://i.supaimg.com/675f619a-0bbe-4fe5-b0c7-85cd3b7af549/024065c7-a3c0-43f2-afab-92739e9e763b.png"
+                        alt="Suzune"
+                        class="character-image"
+                        id="suzuneImage"
+                    >
+
+                    <div class="character-name">
+                        SUZUNE
+                    </div>
+
+                </div>
+
+
+                <!-- Dialog karakter -->
+                <div class="dialogue-box" id="dialogueBox">
+
+                    <div class="dialogue-header">
+                        <span class="dialogue-name">Suzune</span>
+                        <span class="dialogue-indicator"></span>
+                    </div>
+
+                    <p id="characterDialogue" class="dialogue-text"></p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Petunjuk navigasi -->
+            <div class="navigation-hint" id="navigationHint">
+
+                <span class="hint-arrow">←</span>
+
+                <p>YUK GESER HALAMAN KE KIRI</p>
+
+                <span class="hint-arrow">←</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Area navigasi halaman -->
+    <div class="page-transition" id="pageTransition"></div>
+
+
+    <!-- JavaScript -->
+    <script src="./main.js"></script>
+
+</body>
+</html>
